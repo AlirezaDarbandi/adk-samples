@@ -243,7 +243,7 @@ mako==1.3.10
     # via alembic
 markupsafe==3.0.2
     # via mako
-mcp==1.13.1
+mcp==1.23.0
     # via google-adk
 moviepy==2.2.1
     # via video-gen (pyproject.toml)
