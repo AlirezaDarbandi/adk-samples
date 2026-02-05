@@ -316,7 +316,7 @@ proto-plus==1.26.1
     #   google-cloud-speech
     #   google-cloud-texttospeech
     #   google-cloud-trace
-protobuf==6.32.0
+protobuf==6.33.5
     # via
     #   google-api-core
     #   google-cloud-aiplatform
