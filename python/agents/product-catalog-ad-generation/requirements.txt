@@ -235,7 +235,7 @@ langchain-core==0.3.75
     #   langchain-text-splitters
 langchain-text-splitters==0.3.11
     # via langchain
-langsmith==0.4.23
+langsmith==0.6.3
     # via
     #   langchain
     #   langchain-core
