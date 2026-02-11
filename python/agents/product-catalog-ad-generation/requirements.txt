@@ -229,7 +229,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 langchain==0.3.27
     # via video-gen (pyproject.toml)
-langchain-core==0.3.75
+langchain-core==1.2.11
     # via
     #   langchain
     #   langchain-text-splitters
