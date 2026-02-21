@@ -103,7 +103,7 @@ google-auth==2.40.3
     #   toolbox-core
 google-auth-httplib2==0.2.0
     # via google-api-python-client
-google-cloud-aiplatform==1.111.0
+google-cloud-aiplatform==1.133.0
     # via
     #   video-gen (pyproject.toml)
     #   google-adk
